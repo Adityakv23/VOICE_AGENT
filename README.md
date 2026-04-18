@@ -1,13 +1,13 @@
-# 🎙️ VoiceAgent — Voice-Controlled Local AI Agent
+# VoiceAgent — Voice-Controlled Local AI Agent
 
 A voice-controlled AI agent that transcribes speech, classifies intent, and executes local tools — all through a clean Streamlit UI.
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
-Audio Input (mic / file)
+Audio Input (mic/file)
         │
         ▼
  ┌─────────────┐
@@ -55,7 +55,7 @@ Audio Input (mic / file)
 
 ---
 
-## ⚡ Setup
+## Setup
 
 ### 1. Clone the repo
 
@@ -111,7 +111,7 @@ Open [http://localhost:8501](http://localhost:8501) in your browser.
 
 ---
 
-## 🎯 Supported Intents
+## Supported Intents
 
 | Intent | Trigger Example |
 |--------|----------------|
@@ -120,21 +120,21 @@ Open [http://localhost:8501](http://localhost:8501) in your browser.
 | `summarize` | "Summarize: [paste text here]" |
 | `general_chat` | "What is machine learning?" |
 
-### Compound Commands (Bonus ✅)
+### Compound Commands (Bonus)
 
 All intents can be combined in one utterance:
-> "Summarize this text and save it to summary.txt"
-> "Write a retry decorator in Python and create the file"
+> "Summarize this text and save it to summary.txt."
+> "Write a retry decorator in Python and create the file."
 
 ---
 
-## 🛡️ Safety
+## Safety
 
 All file operations are **sandboxed to the `output/` folder**. Path traversal attacks are blocked in `tools.py`. The Human-in-the-Loop confirmation prompt appears before any file is written.
 
 ---
 
-## 🏷️ Hardware / Model Notes
+## Hardware / Model Notes
 
 ### Why Groq instead of a local model?
 
@@ -149,16 +149,16 @@ If you prefer a fully local setup, you can swap `tools.py`'s LLM calls to use [O
 
 ---
 
-## 📦 Bonus Features Implemented
+## Bonus Features Implemented
 
-- ✅ **Compound Commands** — multiple intents in one audio input
-- ✅ **Human-in-the-Loop** — confirmation prompt before any file write
-- ✅ **Graceful Degradation** — all errors caught, pipeline never crashes
-- ✅ **Session Memory** — rolling context passed back to intent classifier; full history tab
+- **Compound Commands** — multiple intents in one audio input
+- **Human-in-the-Loop** — confirmation prompt before any file write
+- **Graceful Degradation** — all errors caught, pipeline never crashes
+- **Session Memory** — rolling context passed back to intent classifier; full history tab
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 voice-agent/
